@@ -1,8 +1,15 @@
 const employees = [
   {
     id: 1,
-    email: "employee1@example.com",
+    firstName: "Aarav",
+    email: "e@e.com",
     password: "12345",
+    taskCounts: {
+      active: 2,
+      newTask: 1,
+      completed: 1,
+      failed: 0,
+    },
     tasks: [
       {
         tasktitle: "Build Login Page",
@@ -38,8 +45,15 @@ const employees = [
   },
   {
     id: 2,
+    firstName: "Vihaan",
     email: "employee2@example.com",
     password: "12345",
+    taskCounts: {
+      active: 1,
+      newTask: 1,
+      completed: 1,
+      failed: 0,
+    },
     tasks: [
       {
         tasktitle: "Design Dashboard",
@@ -65,8 +79,15 @@ const employees = [
   },
   {
     id: 3,
+    firstName: "Ishaan",
     email: "employee3@example.com",
     password: "12345",
+    taskCounts: {
+      active: 2,
+      newTask: 1,
+      completed: 0,
+      failed: 1,
+    },
     tasks: [
       {
         tasktitle: "Setup API",
@@ -102,8 +123,15 @@ const employees = [
   },
   {
     id: 4,
+    firstName: "Aditya",
     email: "employee4@example.com",
     password: "12345",
+    taskCounts: {
+      active: 1,
+      newTask: 1,
+      completed: 1,
+      failed: 0,
+    },
     tasks: [
       {
         tasktitle: "Update Docs",
@@ -129,8 +157,15 @@ const employees = [
   },
   {
     id: 5,
+    firstName: "Kabir",
     email: "employee5@example.com",
     password: "12345",
+    taskCounts: {
+      active: 1,
+      newTask: 1,
+      completed: 1,
+      failed: 1,
+    },
     tasks: [
       {
         tasktitle: "Setup CI/CD",
@@ -177,6 +212,7 @@ export const setLocalStorage = () => {
   localStorage.setItem("admin", JSON.stringify(admin));
 };
 export const getLocalStorage = () => {
-  const data = JSON.parse(localStorage.getItem("employees"));
+  const employees = JSON.parse(localStorage.getItem("employees"));
   const admin = JSON.parse(localStorage.getItem("admin"));
+  return { employees, admin };
 };

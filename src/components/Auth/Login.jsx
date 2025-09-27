@@ -11,7 +11,7 @@ const Login = ({ handleLogin }) => {
     setPassword("");
   };
   return (
-    <div className="flex items-center w-screen h-screen justify-center">
+    <div className="flex items-center w-full h-full justify-center">
       <div className="border-2 rounded-xl  border-emerald-600 p-20">
         <form
           onSubmit={(e) => submitHandler(e)}

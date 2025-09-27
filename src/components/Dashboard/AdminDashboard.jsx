@@ -5,7 +5,7 @@ import AllTask from "../others/AllTask";
 
 const AdminDashboard = () => {
   return (
-    <div className="h-full w-full p-7">
+    <div className="h-full w-full px-5">
       <Header />
       <CreateTask />
       <AllTask />
