@@ -205,6 +205,7 @@ const admin = {
   id: 1,
   email: "admin@example.com",
   password: "12345",
+  firstName: "Kabir",
 };
 
 export const setLocalStorage = () => {

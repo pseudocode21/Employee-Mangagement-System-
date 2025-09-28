@@ -3,10 +3,10 @@ import Header from "../others/Header";
 import CreateTask from "../others/CreateTask";
 import AllTask from "../others/AllTask";
 
-const AdminDashboard = () => {
+const AdminDashboard = (props) => {
   return (
     <div className="h-full w-full px-5">
-      <Header />
+      <Header changeUser={props.changeUser} role={props.role} />
       <CreateTask />
       <AllTask />
     </div>

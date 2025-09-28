@@ -3,14 +3,16 @@ import Header from "../others/Header";
 import TaskListNumbers from "../others/TaskListNumbers";
 import TaskList from "../TaskList/TaskList";
 
-const EmployeeDashboard = ({ data }) => {
-  console.log({ data });
-
+const EmployeeDashboard = (props) => {
   return (
     <>
-      <Header data={data} />
-      <TaskListNumbers data={data} />
-      <TaskList data={data} />
+      <Header
+        changeUser={props.changeUser}
+        data={props.data}
+        role={props.role}
+      />
+      <TaskListNumbers data={props.data} />
+      <TaskList data={props.data} />
     </>
   );
 };
